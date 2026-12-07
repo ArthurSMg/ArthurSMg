@@ -1,4 +1,4 @@
-Hello, I'm Arthur Magalhães. I am a physicist and currently a master's astronomy student at University of São Paulo 🇧🇷.
+Hello, I'm Arthur Magalhães. I am an astrophysicist and currently a PhD student at Nicolaus Copernicus Astronomical Center (NCAC), in Warsaw.
 
 Here you can find some of my projets that are (sometimes) academic related.
 
